@@ -1,4 +1,4 @@
-/*import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useApi } from '../hooks/useApi';
 import { booksAPI, reviewsAPI } from '../services/api';
@@ -254,4 +254,3 @@ const BookDetailsPage = () => {
 };
 
 export default BookDetailsPage;
-*/
